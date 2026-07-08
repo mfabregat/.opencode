@@ -1,0 +1,9 @@
+// .opencode/opencode.jsonc
+{
+    "plugin": [
+        "openslimedit@latest",
+        "@ctxlite/opencode",
+        "@mrgray17/opentoken@latest",
+        "./plugins/caveman/plugin.js"
+    ]
+}
